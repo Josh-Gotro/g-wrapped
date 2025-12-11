@@ -60,6 +60,8 @@ export function FileUpload({ onFileSelected, isLoading = false }: FileUploadProp
         onChange={handleFileInput}
         className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
         disabled={isLoading}
+        placeholder-text="Upload your Spotify CSV file"
+        aria-label='Drop Spotify CSV here'
       />
 
       <div className="text-center">
